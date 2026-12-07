@@ -1,0 +1,38 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:linear-gradient(160deg,#2b1055,#7597de);min-height:100vh;color:#222}
+#app{max-width:720px;margin:0 auto;padding:14px}
+.card{background:#fff;border-radius:22px;padding:18px;margin:12px 0;box-shadow:0 8px 24px #0004}
+h1,h2,h3{margin:.3em 0;color:#3a1c71}
+.hero{text-align:center;color:#fff}.hero h1{color:#fff;font-size:30px}
+.big{font-size:64px;text-align:center}
+input{width:100%;font-size:20px;padding:12px;border-radius:14px;border:2px solid #b39ddb;text-align:center;font-family:inherit}
+button{font-family:inherit;font-size:19px;border:0;border-radius:16px;padding:12px 18px;margin:5px;cursor:pointer;background:#7e57c2;color:#fff;box-shadow:0 4px 0 #4527a0}
+button:active{transform:translateY(3px);box-shadow:none}
+button:disabled{background:#bbb;box-shadow:none;cursor:not-allowed}
+button.alt{background:#ff9800;box-shadow:0 4px 0 #e65100}
+button.ok{background:#43a047;box-shadow:0 4px 0 #1b5e20}
+button.bad{background:#e53935;box-shadow:0 4px 0 #b71c1c}
+.grades{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.grades button{padding:16px 8px}.grades button.sel{background:#ff9800;box-shadow:0 4px 0 #e65100}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opts button{background:#fff;color:#3a1c71;border:3px solid #7e57c2;box-shadow:none;min-height:56px}
+.opts button.ok{background:#c8e6c9;border-color:#43a047}.opts button.bad{background:#ffcdd2;border-color:#e53935}
+.bubble{background:#fff8e1;border:3px solid #ffb300;border-radius:20px;padding:12px;margin:8px 0;font-size:18px}
+.guide{display:flex;align-items:center;gap:10px}.guide .face{font-size:52px}
+.path{display:flex;flex-direction:column;gap:10px}
+.st{display:flex;align-items:center;gap:12px;padding:12px;border-radius:18px;background:#ede7f6;border:3px solid #b39ddb}
+.st.locked{opacity:.5}.st .n{font-size:34px}.st .t{flex:1;font-weight:bold;color:#3a1c71}
+.bar{height:12px;background:#d1c4e9;border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:#ff9800;transition:width .3s}
+.lesson{text-align:center}.lesson .ic{font-size:90px;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px) scale(1.06)}}
+.lesson h2{font-size:28px}.lesson p{font-size:20px;line-height:1.8}
+.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.mem button{height:78px;font-size:26px;background:#7e57c2;padding:4px}.mem button.up{background:#fff;color:#3a1c71;border:3px solid #7e57c2;font-size:18px}.mem button.done{background:#c8e6c9;color:#1b5e20;box-shadow:none}
+.stars{font-size:32px;text-align:center}
+.foot{text-align:center;color:#fff;font-size:14px;margin:18px 0}.foot a{color:#ffe082}
+.tap{font-size:40px;padding:26px;width:100%;background:#e91e63;box-shadow:0 4px 0 #880e4f}
+.blocks{display:flex;gap:6px;justify-content:center;margin:8px}.blocks i{width:34px;height:34px;border-radius:50%;background:#7e57c2;display:inline-block}
+.small{font-size:14px;color:#666}
+.conf{position:fixed;inset:0;pointer-events:none;font-size:34px;overflow:hidden}
+.cert{border:8px double #ff9800;text-align:center;padding:24px;background:#fffde7}
+@media print{body{background:#fff}button,.foot{display:none}}
