@@ -153,6 +153,45 @@ var GRADES=[
   gen:['count','tap'],pairs:[['⭕','روند: 4 نبضات'],['𝅗𝅥','بلانش: نبضتان'],['♩','نوار: نبضة'],['♪','كروش: نصف']]}
 ]}];
 
+/* ===== extra questions and games (kept inside curriculum terms) ===== */
+var EXTRA={
+ 1:[[q('عندما نغنّي النشيد الوطني نشعر بـ…','الاعتزاز بالوطن','الخوف','الملل','النعاس'),q('نغنّي النشيد الوطني بصوت…','واضح وبطريقة صحيحة','مهموس جداً','مزعج','لا نغنّيه'),q('التصفيق على النوار: كم تصفيقة في 3 نوارات؟','3','2','6','1'),q('السكتة مكانها في الإيقاع…','نصمت فيها بقدر النوار','نصفق بقوة','نغني أعلى','نقفز')],
+  [q('صوت العصفور غالباً…','حاد','غليظ','قوي جداً فقط','صامت'),q('صوت الأسد غالباً…','غليظ','حاد','هادئ دائماً','متقطع'),q('عندما نركض الموسيقى تكون…','سريعة','بطيئة جداً','صامتة','هادئة فقط'),q('الصوت الخافت يناسب…','التهويدة','المسيرة','صفارة الإنذار','الرعد')],
+  [q('النبر القوي نسمعه في…','أول المازورة','آخر المازورة','نهاية الأغنية فقط','لا نسمعه'),q('نصفق على النبر القوي بـ…','قوة','همس','لا نصفق','ضعف'),q('كل مازورة تبدأ بـ…','نبر قوي','سكتة دائماً','مفتاح','وتر')],
+  [q('تمثّل آلات الباند مجموعة من…','الآلات الإيقاعية','الآلات الوترية','الألعاب الرياضية','الكتب'),q('نؤدي مقطوعة الباند مع…','زملائنا','أنفسنا فقط بصمت','لا أحد','الحيوانات')],
+  [q('كروش واحد يأخذ…','نصف نبضة','نبضتين','نبضة كاملة','أربع نبضات'),q('نوار = كروش + …','كروش','بلانش','روند','سكتة نوار'),q('نصفّق كروشين في…','نبضة واحدة','أربع نبضات','نبضتين','لا شيء')],
+  [q('نكتب النغمات على…','المدرج الموسيقي','الورقة الفارغة فقط','الجدار','الباب'),q('مفتاح صول يُرسم في…','بداية المدرج','نهاية المدرج','وسط الورقة','لا يُرسم'),q('نبدأ عدّ خطوط المدرج من…','الأسفل','الأعلى','اليمين','اليسار')]],
+ 2:[[q('البلانش يساوي كم نوار؟','2','1','4','نصف'),q('نصفّق البلانش…','بنبضتين','بنبضة','بنصف نبضة','لا نصفّق'),q('أي علامة أطول؟','البلانش','النوار','الكروش','كلها سواء')],
+  [q('نحدد نغمة صول بـ…','مفتاح صول','مفتاح الباب','فورتي','الروند'),q('أسفل خط في المدرج هو…','الخط الأول','الخط الخامس','المسافة الرابعة','لا يوجد'),q('عدد مسافات المدرج…','4','5','3','10')],
+  [q('نتعلم أن الكاسر والرحماني من التراث…','العماني','الياباني','الأوروبي','البحري فقط'),q('نستخدم الكاسر والرحماني في…','الفنون الشعبية','الأوركسترا الكبيرة فقط','الألعاب الإلكترونية','لا نستخدمهما'),q('في الصف نؤدي إيقاع الكاسر والرحماني بـ…','التصفيق والنقر','العزف الحقيقي','الركض','الرسم')],
+  [q('ثاني درجة في السلم…','ري','دو','مي','سي'),q('ما الدرجة بعد «مي»؟','فا','ري','سي','دو'),q('ما الدرجة قبل «لا»؟','صول','سي','فا','دو')],
+  [q('من دو إلى فا مسافة…','الرابعة','الخامسة','الثالثة','الثامنة'),q('من دو إلى صول مسافة…','الخامسة','الرابعة','الثانية','الثامنة'),q('المسافة الصاعدة تنتقل من الغليظ إلى…','الحاد','الغليظ','الصمت','الهدوء')],
+  [q('الإكسيليفون المعدني شرائحه من…','المعدن','الورق','القماش','الماء'),q('نغنّي نشيد نظافتي لنتعلم…','أهمية النظافة','أهمية النوم فقط','أهمية السرعة','لا شيء'),q('نشيد الرفق بالحيوان يعلّمنا…','عدم إيذاء الحيوان','إيذاءه','تجاهله','صيده')]],
+ 3:[[q('علم السلطنة فيه ألوان…','الأحمر والأبيض والأخضر','الأزرق فقط','الأسود فقط','الأصفر فقط'),q('ميزان ثلاثي: عدد النبضات…','3','2','4','5'),q('عند أداء إشارات الميزان نحترم…','النظام والدقة','الفوضى','الصمت دائماً','السرعة فقط')],
+  [q('«دو الوسطى» تُكتب…','تحت المدرج على خط إضافي','فوق المدرج','على الخط الخامس','لا تُكتب'),q('الخط الإضافي خط…','صغير خارج المدرج','كبير جداً','عمودي','لا مكان له'),q('أسماء خطوط المدرج نعدّها من…','الأسفل','الأعلى','أي مكان','لا نعدّها')],
+  [q('أربيج دو الكبير ثلاث نغمات هي…','دو مي صول','ري فا لا','فا لا سي','دو ري مي'),q('الأورج يُعزف بالضغط على…','المفاتيح','الأوتار','الطبل','الأنبوب'),q('أول نغمة في أربيج دو الكبير…','دو','صول','مي','سي')],
+  [q('نقيس القيمة الزمنية بالنسبة إلى…','النوار','الألوان','الأشكال','الأرقام فقط'),q('نصفّق الشكل الإيقاعي ثم…','ندوّنه','نمحوه','نهمله','نرميه')],
+  [q('ديمنويندو معناه الصوت…','يقلّ','يزداد','يتوقف','لا يتغير'),q('كريشيندو معناه الصوت…','يزداد','يقلّ','يتوقف','لا يتغير'),q('نعبّر عن الديمنويندو بيدنا بـ…','خفضها','رفعها','ثباتها','إخفائها')],
+  [q('نؤدي العلامات الإيقاعية بالتصفيق أو…','النقر','القفز','الصراخ','النوم'),q('الصولفيج هو قراءة…','أسماء النغمات','الصور','الأرقام فقط','الحروف فقط'),q('نغنّي عن السلامة لـ…','نحافظ على أنفسنا','نخاف','نهمل','نجري')]],
+ 4:[[q('الصوت الخافت اسمه…','بيانو','فورتي','كريشيندو','ستاكاتو'),q('الصوت المتقطع…','ستاكاتو','ليجاتو','فورتي','كريشيندو'),q('التظليلات اللحنية تساعد على…','الأداء التعبيري','الصمت','الكتابة فقط','النوم')],
+  [q('نحترم العاملين في الحرف التقليدية لأنهم…','يحفظون التراث','لا قيمة لهم','يلعبون','يسرعون')],
+  [q('الأكورديون له…','منفاخ','أنبوب فقط','وتر واحد','جلد طبل'),q('نغنّي نشيد السلم الموسيقي لنحفظ…','درجات السلم','الأرقام','الحروف','الألوان'),q('نميّز صوت الأكورديون عن غيره بـ…','الاستماع','الشم','اللمس','الذوق')],
+  [q('نصفّق وحدات الميزان…','بانتظام','عشوائياً','لا نصفّق','بصمت'),q('في الميزان الرباعي النبر القوي في…','أول النبضات','آخر نبضة فقط','كل نبضة','لا يوجد'),q('الميزان الثنائي أبسط من…','الرباعي','الصفر','النوار','الروند')],
+  [q('الروند يساوي…','بلانشين','نواراً واحداً','كروشاً واحداً','نصف بلانش')]]
+};
+var ADDG={
+ 1:[['simon'],['meter2'],['meter','rmatch'],['rmatch','measure'],['measure','rmatch'],['simon']],
+ 2:[['measure','rmatch'],['simon'],['rmatch'],['simon','measure'],['simon'],['rmatch']],
+ 3:[['meter','measure'],['simon'],['simon'],['rmatch','measure'],['rmatch'],['meter','simon']],
+ 4:[['rmatch'],['rmatch','measure'],['simon'],['meter','measure'],['measure','rmatch']]
+};
+GRADES.forEach(function(g){g.units.forEach(function(u,i){
+ if(EXTRA[g.n]&&EXTRA[g.n][i])u.qs=u.qs.concat(EXTRA[g.n][i]);
+ if(ADDG[g.n]&&ADDG[g.n][i])u.gen=u.gen.concat(ADDG[g.n][i]);
+});
+ g.units.forEach(function(u,i){if(g.n<3&&i===0)u.anthem=1;});
+});
+
 /* ===== state ===== */
 var KEY='music_champions_oman_v1';
 var S={name:'',grade:0,stars:{},tricky:[]};
@@ -181,7 +220,7 @@ function G(){return GRADES[S.grade-1];}
 function map(){
  var g=G(),h='<div class="card guide"><div class="face">'+g.guide+'</div><div class="bubble" style="flex:1">أهلاً يا '+esc(S.name)+'! أنا '+g.gname+'، مرشدك في '+g.name+'. هيا نصعد المحطات!</div></div>';
  var total=0;g.units.forEach(function(u,i){total+=S.stars[skey(g.n,i)]||0;});
- h+='<div class="card"><b>النجوم: '+total+' / '+g.units.length*3+' ⭐</b><div class="bar"><i style="width:'+total/(g.units.length*3)*100+'%"></i></div></div><div class="path">';
+ h+='<div class="card"><b>النجوم: '+total+' / '+g.units.length*3+' ⭐</b><div class="bar"><i style="width:'+total/(g.units.length*3)*100+'%"></i></div></div><div class="card"><b>🇴🇲 النشيد الوطني: السلام السلطاني</b><br><audio controls preload="none" src="anthem.mp3" style="width:100%"></audio><div class="small">نقف باحترام ونغنّي معاً. التسجيل: عزف فرقة موسيقى البحرية الأمريكية، مصدره ويكيميديا كومنز (ملكية عامة).</div></div><div class="path">';
  g.units.forEach(function(u,i){var prev=i===0||(S.stars[skey(g.n,i-1)]||0)>0;var s=S.stars[skey(g.n,i)]||0;
   h+='<div class="st '+(prev?'':'locked')+'"><div class="n">'+u.e+'</div><div class="t">المحطة '+(i+1)+': '+u.t+'<div>'+'⭐'.repeat(s)+'☆'.repeat(3-s)+'</div></div><button '+(prev?'':'disabled')+' data-u="'+i+'">'+(prev?'ابدأ':'🔒')+'</button></div>';});
  h+='</div><div class="card"><button class="alt" id="rv">راجع الكلمات الصعبة ('+S.tricky.filter(function(t){return t.g===g.n;}).length+')</button><button id="cert" '+(total>=g.units.length*3-5?'':'disabled')+'>🏅 الشهادة</button><button id="chg">تغيير الطالب</button></div>'+foot();
@@ -191,9 +230,10 @@ function map(){
  document.getElementById('cert').onclick=certificate;
  document.getElementById('rv').onclick=review;
 }
+function anthemBtn(){return '<div class="bubble">🇴🇲 استمع إلى نشيد السلام السلطاني. نقف باحترام أثناء النشيد.<br><audio controls preload="none" src="anthem.mp3" style="width:100%"></audio></div>';}
 function lesson(u,i){
  var un=G().units[u],l=un.lesson[i],last=i===un.lesson.length-1;
- $app.innerHTML='<div class="card guide"><div class="face">'+G().guide+'</div><div class="bubble" style="flex:1">'+G().gname+': تعلّم معي ('+(i+1)+'/'+un.lesson.length+')</div></div><div class="card lesson"><div class="ic">'+l.i+'</div><h2>'+l.h+'</h2><p>'+l.p+'</p><button id="sy">🔊 اسمعها</button></div><div class="card"><button class="ok" id="nx">'+(last?'إلى التدريب 🎮':'التالي ➡️')+'</button><button id="sk">تخطّي إلى التدريب</button></div>'+foot();
+ $app.innerHTML='<div class="card guide"><div class="face">'+G().guide+'</div><div class="bubble" style="flex:1">'+G().gname+': تعلّم معي ('+(i+1)+'/'+un.lesson.length+')</div></div><div class="card lesson"><div class="ic">'+l.i+'</div><h2>'+l.h+'</h2><p>'+l.p+'</p><button id="sy">🔊 اسمعها</button>'+(un.anthem?anthemBtn():'')+'</div><div class="card"><button class="ok" id="nx">'+(last?'إلى التدريب 🎮':'التالي ➡️')+'</button><button id="sk">تخطّي إلى التدريب</button></div>'+foot();
  document.getElementById('sy').onclick=function(){say(l.h+'. '+l.p);};
  document.getElementById('nx').onclick=function(){last?play(u):lesson(u,i+1);};
  document.getElementById('sk').onclick=function(){play(u);};
@@ -205,6 +245,10 @@ function mk(type,u){
  if(type==='pitch'){var k=Object.keys(NOTES),a=pick(k),b=pick(k);while(a===b)b=pick(k);return{t:'listen',q:'اسمع الصوتين. أيهما أحدّ (أعلى)؟',play:function(){note(a,0,0.6);note(b,0.8,0.6);},o:['الأول','الثاني'],a:NOTES[a]>NOTES[b]?'الأول':'الثاني'};}
  if(type==='dyn'){var soft=Math.random()<.5;return{t:'listen',q:'اسمع الصوت. هل هو قوي أم هادئ؟',play:function(){note('A4',0,0.9,soft?0.04:0.6);},o:['قوي','هادئ'],a:soft?'هادئ':'قوي'};}
  if(type==='tempo'){var fast=Math.random()<.5;return{t:'listen',q:'اسمع الإيقاع. هل هو سريع أم بطيء؟',play:function(){for(var i=0;i<6;i++)drum(i*(fast?0.22:0.7),0.5);},o:['سريع','بطيء'],a:fast?'سريع':'بطيء'};}
+ if(type==='rmatch'){var P=[['n','n','k','n'],['k','n','n','n'],['n','k','k','n'],['n','n','n','k'],['k','k','n','n']];var pat=pick(P);function sym(p){return p.map(function(x){return x==='n'?'♩':'♫';}).join(' ');}var opts=shuffle(P.filter(function(p){return p!==pat;})).slice(0,2).map(sym);opts.push(sym(pat));return{t:'listen',q:'اسمع الإيقاع (♩ نوار، ♫ كروشان). أي كتابة تطابقه؟',play:function(){var t=0;pat.forEach(function(x){if(x==='n'){drum(t,0.6);t+=0.6;}else{drum(t,0.5);drum(t+0.3,0.5);t+=0.6;}});},o:opts,a:sym(pat)};}
+ if(type==='meter'||type==='meter2'){var ms=type==='meter2'?2:pick([2,3,4]);var nm={2:'ثنائي',3:'ثلاثي',4:'رباعي'};return{t:'listen',q:'اسمع النبضات. في كل مازورة نبر قوي واحد في الأول. ما الميزان؟',play:function(){for(var m=0;m<3;m++)for(var b=0;b<ms;b++){drum((m*ms+b)*0.6,b===0?0.9:0.35);}},o:['ثنائي','ثلاثي','رباعي'],a:nm[ms]};}
+ if(type==='measure'){var tg=g.n===1?2:(g.n===3?3:4);var syms=[{s:'♩',v:1,n:'نوار'},{s:'♫',v:1,n:'كروشان'},{s:'𝅗𝅥',v:2,n:'بلانش'}];if(g.n===4)syms.push({s:'⭕',v:4,n:'روند'});if(g.n===1)syms=syms.slice(0,2);return{t:'measure',q:'كوّن مازورة مجموع نبضاتها '+tg+': اضغط العلامات',target:tg,syms:syms};}
+ if(type==='simon'){var keys=g.n<3?['C4','D4','E4','F4','G4']:['C4','D4','E4','F4','G4','A4','B4','C5'];var len=g.n<3?3:4;var seq=[];for(var z=0;z<len;z++)seq.push(pick(keys));return{t:'simon',q:'كرّر اللحن: استمع ثم اضغط الأزرار بنفس الترتيب',keys:keys,seq:seq};}
  if(type==='leg'){var lg=Math.random()<.5;return{t:'listen',q:'اسمع النغمات. هل هي متصلة (ليجاتو) أم متقطعة (ستاكاتو)؟',play:function(){['C4','D4','E4','F4'].forEach(function(n,i){note(n,i*0.45,lg?0.5:0.12);});},o:['متصلة (ليجاتو)','متقطعة (ستاكاتو)'],a:lg?'متصلة (ليجاتو)':'متقطعة (ستاكاتو)'};}
  if(type==='count'){var n=2+Math.floor(Math.random()*(g.n>2?5:3));var o=[];for(var i=1;i<=7;i++)if(i!==n)o.push(i);o=shuffle(o).slice(0,3);o.push(n);return{t:'listen',q:'اسمع الطرقات. كم طرقة سمعت؟',play:function(){for(var i=0;i<n;i++)drum(i*0.55,0.6);},o:o.map(String),a:String(n)};}
  if(type==='staff'){var pool=g.n<4?['C4','E4','G4','B4','D4','F4','A4']:Object.keys(NOTES);var nn=pick(pool);var wrong=shuffle(Object.keys(SOL).filter(function(x){return x!==nn;})).slice(0,3).map(function(x){return SOL[x];});wrong.push(SOL[nn]);return{t:'staff',q:'ما اسم هذه النغمة؟',n:nn,play:function(){note(nn,0,0.8);},o:wrong,a:SOL[nn]};}
@@ -214,17 +258,17 @@ function mk(type,u){
 function build(u){
  var un=G().units[u],list=[];
  shuffle(un.qs).forEach(function(x){list.push(x);});
- list=list.slice(0,8);
+ list=list.slice(0,9);
  un.gen.forEach(function(t){list.push(mk(t,u));});
  if(un.pairs)list.push({t:'memory',pairs:un.pairs});
  // fill listening if short
- var tries=0;while(list.length<8&&tries++<10){list.push(mk(pick(['pitch','dyn','tempo','count']),u));}
- return shuffle(list.filter(Boolean)).concat([{t:'boss'}]);
+ var tries=0;while(list.length<9&&tries++<10){list.push(mk(pick(['pitch','dyn','tempo','count']),u));}
+ return shuffle(list.filter(Boolean));
 }
 function bossQ(u){var un=G().units[u];var pool=un.qs.length?un.qs:[q('أي هذه موسيقى؟','نغمات منظمة','ضجيج','صمت','صراخ')];var x=pick(pool);return Object.assign({},x,{boss:true});}
 
 var cur=null;
-function play(u){var items=build(u);items[items.length-1]=bossQ(u);cur={u:u,items:items,i:0,wrong:0};show();}
+function play(u){var items=build(u);items.push(bossQ(u));cur={u:u,items:items,i:0,wrong:0};show();}
 function show(){
  var it=cur.items[cur.i];if(!it){return end();}
  var head='<div class="card guide"><div class="face">'+G().guide+'</div><div class="bubble" style="flex:1">'+(it.boss?'⚔️ سؤال الزعيم! ':'')+'سؤال '+(cur.i+1)+' من '+cur.items.length+'<div class="bar"><i style="width:'+cur.i/cur.items.length*100+'%"></i></div></div></div>';
@@ -234,6 +278,8 @@ function show(){
  if(it.t==='order')return orderQ(head,it);
  if(it.t==='tap')return tapQ(head,it);
  if(it.t==='memory')return memQ(head,it);
+ if(it.t==='measure')return measureQ(head,it);
+ if(it.t==='simon')return simonQ(head,it);
 }
 function result(ok,key){
  if(ok){fan();}else{buzz();cur.wrong++;if(key&&!S.tricky.some(function(t){return t.k===key;})){S.tricky.push({g:G().n,k:key,item:key});save();}}
@@ -296,6 +342,28 @@ function memQ(head,it){
   if(open.length===2){var a=cards[+open[0].dataset.i],d=cards[+open[1].dataset.i];
    if(a.id===d.id){tone(660,0,0.2,0.2);open.forEach(function(x){x.className='done';});open=[];matched++;if(matched===it.pairs.length){result(miss<4);nextBtn();}}
    else{miss++;lock=true;buzz();setTimeout(function(){open.forEach(function(x){x.textContent='❓';x.className='';});open=[];lock=false;},800);}}
+ };});
+}
+function measureQ(head,it){
+ var h=head+'<div class="card"><h2>'+it.q+'</h2><div class="opts" id="sy2">';
+ it.syms.forEach(function(x,i){h+='<button data-i="'+i+'">'+x.s+'<br><small>'+x.n+' ('+(x.v)+')</small></button>';});
+ h+='</div><p class="stars" id="mz">| |</p><p id="tot" class="small">المجموع: 0</p><button id="ck" class="ok">تحقّق</button><button id="rz">إعادة</button><div id="fb"></div></div>';$app.innerHTML=h;
+ var sum=0,arr=[],done=false;
+ function ref(){document.getElementById('mz').textContent='| '+arr.join(' ')+' |';document.getElementById('tot').textContent='المجموع: '+sum;}
+ [].forEach.call($app.querySelectorAll('#sy2 button'),function(b){b.onclick=function(){if(done)return;var x=it.syms[+b.dataset.i];sum+=x.v;arr.push(x.s);tone(500,0,0.12,0.2);ref();};});
+ document.getElementById('rz').onclick=function(){sum=0;arr=[];ref();};
+ document.getElementById('ck').onclick=function(){if(done)return;if(sum===it.target){done=true;result(true);nextBtn();}else{if(!it._w){it._w=1;result(false,'ملء المازورة');}document.getElementById('tot').textContent='المجموع '+sum+' وليس '+it.target+'. جرّب مرة أخرى';sum=0;arr=[];document.getElementById('mz').textContent='| |';}};
+}
+function simonQ(head,it){
+ var h=head+'<div class="card"><h2>'+it.q+'</h2><button class="alt" id="pl">🔊 استمع</button><div class="opts" id="kb">';
+ it.keys.forEach(function(k){h+='<button data-n="'+k+'">'+SOL[k]+'</button>';});
+ h+='</div><p id="seq" class="stars">&nbsp;</p><div id="fb"></div></div>';$app.innerHTML=h;
+ var pos=0,done=false,bad=false;
+ function pl(){ac();it.seq.forEach(function(n,i){note(n,i*0.55,0.45);});}
+ document.getElementById('pl').onclick=pl;setTimeout(pl,300);
+ [].forEach.call($app.querySelectorAll('#kb button'),function(b){b.onclick=function(){if(done)return;var n=b.dataset.n;note(n,0,0.4);
+  if(n===it.seq[pos]){pos++;document.getElementById('seq').textContent='✔'.repeat(pos);if(pos===it.seq.length){done=true;result(true);nextBtn();}}
+  else{buzz();pos=0;document.getElementById('seq').textContent='✖ من البداية';if(!bad){bad=true;result(false,'تكرار اللحن');}}
  };});
 }
 function end(){
