@@ -19,6 +19,16 @@ Units, lessons and terms follow the official Ministry of Education document "tea
 
 المصدر: وثيقة «المحتوى التدريسي لمادة المهارات الموسيقية» الرسمية (الفصل الأول والثاني، الصفوف 1 إلى 4). لم نطّلع على نص كتاب الطالب، والأسئلة والتدريبات أصلية، ويُفضّل أن تراجعها المعلمة.
 
+## Development
+
+This is a static site with no build step. Edit `index.html`, `app.css`, or `app.js`, then preview locally:
+
+```bash
+python3 -m http.server 8000
+```
+
+Open `http://localhost:8000`. After publishing CSS or JavaScript changes, update the cache-version query in `index.html` so school browsers load the new files immediately.
+
 ## Project status
 
 Live on GitHub Pages and maintained as a static browser app. Student progress stays on the student's own device; there is no account, server, or tracking.
