@@ -19,6 +19,10 @@ Units, lessons and terms follow the official Ministry of Education document "tea
 
 المصدر: وثيقة «المحتوى التدريسي لمادة المهارات الموسيقية» الرسمية (الفصل الأول والثاني، الصفوف 1 إلى 4). لم نطّلع على نص كتاب الطالب، والأسئلة والتدريبات أصلية، ويُفضّل أن تراجعها المعلمة.
 
+## Project status
+
+Live on GitHub Pages and maintained as a static browser app. Student progress stays on the student's own device; there is no account, server, or tracking.
+
 ## License and reuse
 All rights reserved by the author. Made for a specific teacher and class; please ask before reuse. Contact: https://wa.me/96871787129
 
